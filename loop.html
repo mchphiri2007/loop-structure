@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Loop Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 8px;
+            background-color: #4CAF50;
+            color: white;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>Array Loop </h1>
+    <button onclick="loopArray()">Show Array in Console</button>
+
+    <script>
+        const fruits = ["Apple", "Banana", "Cherry", "Mango", "Orange"];
+
+        // Arrow function to loop over array
+        const loopArray = () => {
+            fruits.forEach(fruit => console.log(fruit));
+            alert("Check the console to see the array output!");
+        }
+    </script>
+</body>
+</html>
